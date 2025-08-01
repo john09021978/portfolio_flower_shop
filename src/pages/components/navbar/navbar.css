@@ -1,0 +1,184 @@
+div {
+  margin: 0%;
+  padding: 0%;
+  width: 1920px;
+  height: 186px;
+}
+div .navBarWrapper {
+  width: 100%;
+  height: 186px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: pink;
+}
+div .navBarWrapper .mainNaviWrapper {
+  width: 1110px;
+  height: 50px;
+  display: flex;
+  flex-direction: row;
+}
+div .navBarWrapper .mainNaviWrapper .lineNaviWrapper {
+  width: 1110px;
+  height: 50px;
+  display: flex;
+  flex-direction: row;
+}
+div .navBarWrapper .mainNaviWrapper .lineNaviWrapper .naviWrapper {
+  width: 878px;
+  height: 50px;
+  display: flex;
+  flex-direction: row;
+}
+div .navBarWrapper .mainNaviWrapper .lineNaviWrapper .naviWrapper .naviBlockWrapper {
+  padding: 0%;
+  width: 809px;
+  height: 17px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+div .navBarWrapper .mainNaviWrapper .lineNaviWrapper .naviWrapper .naviBlockWrapper .anchorWrapper {
+  width: auto;
+  display: flex;
+  flex-direction: row;
+}
+div .navBarWrapper .mainNaviWrapper .lineNaviWrapper .naviWrapper .naviBlockWrapper .anchorWrapper a {
+  font-size: 14px;
+  text-decoration: none;
+  text-align: center;
+  color: #444444;
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+}
+div .navBarWrapper .mainNaviWrapper .lineNaviWrapper .authWrapper {
+  padding: inherit;
+  width: 232px;
+  height: 50px;
+  display: flex;
+  flex-direction: row;
+}
+div .navBarWrapper .mainNaviWrapper .lineNaviWrapper .authWrapper .anchorWrapper2 {
+  height: auto;
+}
+div .navBarWrapper .mainNaviWrapper .lineNaviWrapper .authWrapper .anchorWrapper2 a {
+  color: #444444;
+  font-size: 0.7291666667vw;
+  text-decoration: none;
+}
+div .navBarWrapper .contactWrapper {
+  width: 1110px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  height: 56px;
+  justify-content: space-between;
+}
+div .navBarWrapper .contactWrapper .logoWrapper {
+  display: flex;
+  flex-direction: column;
+  width: 206px;
+  height: 54px;
+}
+div .navBarWrapper .contactWrapper .logoWrapper img {
+  width: 206px;
+  height: 36px;
+}
+div .navBarWrapper .contactWrapper .logoWrapper p {
+  font-family: "Rubik", sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  padding: 0%;
+  margin: 0%;
+}
+div .navBarWrapper .contactWrapper .centerWrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 409px;
+  height: 56px;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .phoneWrapper {
+  width: 152px;
+  height: 56px;
+  display: flex;
+  flex-direction: column;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .phoneWrapper .phoneNumberWrapper {
+  width: 152px;
+  height: 28px;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .phoneWrapper .phoneNumberWrapper a {
+  text-decoration: none;
+  color: #444444;
+  font-family: "Rubik", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  padding: 0%;
+  margin: 0%;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .adressWrapper {
+  width: 207px;
+  height: 46px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .adressWrapper .timeWorkWrapper {
+  width: 194px;
+  height: 17px;
+  display: flex;
+  flex-direction: row;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .adressWrapper .timeWorkWrapper img {
+  width: 16px;
+  height: 16px;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .adressWrapper .timeWorkWrapper .timeWrapper {
+  width: 173px;
+  height: 17px;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .adressWrapper .timeWorkWrapper .timeWrapper p {
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+  color: #444444;
+  padding: 0%;
+  margin: 0%;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .adressWrapper .centreAdressWrapper {
+  width: 207px;
+  height: 17px;
+  display: flex;
+  flex-direction: row;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .adressWrapper .centreAdressWrapper img {
+  width: 16px;
+  height: 16px;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .adressWrapper .centreAdressWrapper .mapWrapper {
+  width: 186px;
+  height: 17px;
+  align-content: center;
+}
+div .navBarWrapper .contactWrapper .centerWrapper .adressWrapper .centreAdressWrapper .mapWrapper a {
+  text-decoration: none;
+  color: #444444;
+  font-family: "Rubik", sans-serif;
+  font-size: 14px;
+}
+div .navBarWrapper .contactWrapper .likeBasketWrapper .likeWrapper {
+  width: 103px;
+  height: 28;
+}
+div .navBarWrapper .contactWrapper .likeBasketWrapper .likeWrapper img {
+  width: 28px;
+  height: 28px;
+}
+div .navBarWrapper .assortWrapper {
+  display: flex;
+  flex-direction: row;
+  background-image: linear-gradient(90deg, #3CB950 0%, #13DD33 100%);
+  width: 100%;
+  height: 50PX;
+}/*# sourceMappingURL=navbar.css.map */
